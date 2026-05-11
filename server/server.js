@@ -28,7 +28,7 @@ app.use('/api/tasks', require('./routes/taskRoutes.js'));
 app.use('/api/events', require('./routes/eventRoutes.js'));
 app.use('/api/subscriptions', require('./routes/subscriptionRoutes.js'));
 
-app.get('/', (_req, res) => {
+app.get('/', (_req, res) => { 
   res.send('API is running...');
 });
 

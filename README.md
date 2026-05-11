@@ -1,3 +1,4 @@
+
 # TrackForge
 
 TrackForge is a unified personal productivity and finance web application built with the MERN stack. It merges an Expense Tracker and a Schedule / Task Tracker into one clean dashboard.
